@@ -2,13 +2,22 @@
 
 Proposta de site para o AGD Centro de Eventos, em Dracena/SP. É uma demonstração: as fotografias são ilustrativas e as informações comerciais ainda não confirmadas aparecem marcadas como “A confirmar”.
 
+**Demonstração online:** https://agd-centro-de-eventos.vercel.app
+
 ## Como rodar
 
 ```bash
 npm install
-npm run dev      # ambiente de desenvolvimento
-npm run build    # gera dist/index.html, um único arquivo com tudo embutido
+npm run dev        # ambiente de desenvolvimento
+npm run typecheck  # verificação de tipos
+npm run build      # gera dist/index.html, um único arquivo com tudo embutido
 ```
+
+## Documentação
+
+- [Precificação do projeto](docs/precificacao-agd-centro-de-eventos.md)
+- [Diretrizes do repositório](AGENTS.md)
+- [Como contribuir](CONTRIBUTING.md)
 
 ## Onde editar
 
